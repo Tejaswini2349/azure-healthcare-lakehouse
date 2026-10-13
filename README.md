@@ -159,5 +159,19 @@ HealthLake includes a local Streamlit app that uses Gemini AI to answer plain-En
 ```bash
 conda activate healthcare-lakehouse
 pip install -r requirements.txt
-export GEMINI_API_KEY="your_gemini_api_key"
+streamlit run src/ai_assistant/app.py
+
+## Data Quality Dashboard
+
+HealthLake includes a Streamlit dashboard that shows the quality of synthetic patient data before and after cleaning.
+
+- Bronze/raw layer: 300 patient records
+- Duplicate patient IDs found: 10
+- Missing values found: 10
+- Silver/clean layer: 280 records after removing duplicate and incomplete records
+- Dashboard includes patient distribution by state and missing values by column
+
+Run the dashboard locally:
+
+```bash
 streamlit run src/ai_assistant/app.py
